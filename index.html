@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>البرايجي للأفراح والمناسبات</title>
+  <meta name="description" content="البرايجي للأفراح والمناسبات — كراء لوازم الأفراح، الديكورات، الطاولات، آلات المؤثرات، DJ وتجهيز المناسبات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08070a;--card:#121016;--gold:#d8ad62;--gold2:#f4d38f;--text:#fffaf0;--muted:#bdb5aa;--line:rgba(216,173,98,.22)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Cairo,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    .nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(8,7,10,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-inner{height:74px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;color:var(--gold2);font-size:1.05rem}
+    .brand span{display:block;color:#fff;font-size:.72rem;font-weight:400;opacity:.75}
+    .links{display:flex;gap:25px;color:#ddd}
+    .links a:hover{color:var(--gold2)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:7px 11px;border-radius:10px}
+    .hero{min-height:100vh;display:grid;place-items:center;position:relative;overflow:hidden;background:
+      radial-gradient(circle at 18% 25%,rgba(216,173,98,.18),transparent 30%),
+      radial-gradient(circle at 82% 55%,rgba(150,80,190,.12),transparent 28%),
+      linear-gradient(135deg,#08070a 0%,#110e13 55%,#08070a 100%)}
+    .hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(to bottom,black,transparent)}
+    .hero-content{position:relative;z-index:2;text-align:center;padding:120px 0 70px}
+    .eyebrow{color:var(--gold2);letter-spacing:2px;font-size:.85rem;margin-bottom:14px}
+    h1{font-size:clamp(2.5rem,7vw,5.4rem);line-height:1.15;margin-bottom:18px}
+    h1 em{font-family:"Playfair Display",serif;color:var(--gold2);font-style:normal}
+    .hero p{max-width:720px;margin:auto;color:var(--muted);font-size:1.08rem}
+    .buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 22px;border-radius:999px;border:1px solid var(--line);font-weight:700;transition:.2s}
+    .btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120b;border:0}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    section{padding:90px 0}
+    .section-title{text-align:center;margin-bottom:42px}
+    .section-title small{color:var(--gold2)}
+    .section-title h2{font-size:2.2rem;margin-top:5px}
+    .section-title p{color:var(--muted);margin-top:8px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#151218,#0f0d11);border:1px solid var(--line);border-radius:20px;padding:27px;transition:.25s}
+    .card:hover{transform:translateY(-5px);border-color:rgba(216,173,98,.55)}
+    .icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:rgba(216,173,98,.1);color:var(--gold2);font-size:1.5rem;margin-bottom:16px}
+    .card h3{margin-bottom:7px}.card p{color:var(--muted);font-size:.95rem}
+    .machines{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .machine{padding:18px 20px;border:1px solid var(--line);border-radius:15px;background:#100e12;display:flex;gap:12px;align-items:center}
+    .machine b{color:#eee}.machine span{color:var(--gold2)}
+    .cta{background:linear-gradient(135deg,rgba(216,173,98,.13),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:28px;padding:45px;text-align:center}
+    .socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .social{border:1px solid var(--line);padding:11px 17px;border-radius:12px;color:#eee}
+    .social:hover{border-color:var(--gold2);color:var(--gold2)}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);text-align:center}
+    .phone{font-size:1.4rem;color:var(--gold2);font-weight:800;direction:ltr;display:inline-block}
+    @media(max-width:760px){
+      .links{display:none;position:absolute;top:74px;right:0;left:0;background:#0c0a0e;padding:20px;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}
+      .links.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.machines{grid-template-columns:1fr}
+      section{padding:70px 0}.cta{padding:30px 18px}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">البرايجي للأفراح والمناسبات<span>لمناسباتكم... نصنع الأجواء</span></a>
+      <button class="menu" aria-label="فتح القائمة">☰</button>
+      <nav class="links">
+        <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#machines">المؤثرات</a><a href="#contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="eyebrow">✨ أفراح • مناسبات • ديكور • أجواء استثنائية</div>
+        <h1>البرايجي <em>للأفراح والمناسبات</em></h1>
+        <p>كل ما تحتاجه لصناعة مناسبة مميزة في مكان واحد — كراء لوازم الأفراح، ديكورات أنيقة، طاولات، مؤثرات خاصة وDJ.</p>
+        <div class="buttons">
+          <a class="btn primary" href="tel:0771037154">📞 اتصل الآن</a>
+          <a class="btn" href="https://wa.me/213771037154" target="_blank">💬 تواصل عبر واتساب</a>
+          <a class="btn" href="#services">اكتشف خدماتنا</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-title"><small>خدماتنا</small><h2>نجهّز مناسبتك من الألف إلى الياء</h2><p>اختيارات عملية ولمسات عصرية لتجعل أجواء الحفل أجمل.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">💍</div><h3>كراء لوازم الأفراح</h3><p>تجهيزات ولوازم مناسبة للحفلات والأعراس والمناسبات الخاصة.</p></article>
+          <article class="card"><div class="icon">✨</div><h3>الديكورات</h3><p>ديكورات ولمسات احتفالية تساعدك على صناعة أجواء راقية ومميزة.</p></article>
+          <article class="card"><div class="icon">🪑</div><h3>الطاولات</h3><p>تجهيز وترتيب الطاولات بما يناسب طبيعة المناسبة والديكور.</p></article>
+          <article class="card"><div class="icon">🎧</div><h3>DJ</h3><p>أجواء موسيقية وحضور DJ لإضفاء الحيوية على حفلتكم.</p></article>
+          <article class="card"><div class="icon">❄️</div><h3>مؤثرات خاصة</h3><p>مجموعة من الآلات لإضافة لحظات مميزة أثناء الدخول والاحتفال والتصوير.</p></article>
+          <article class="card"><div class="icon">🌟</div><h3>تجهيز المناسبات</h3><p>حلول متكاملة تجمع الديكور والتجهيز والمؤثرات في أجواء متناسقة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="machines">
+      <div class="container">
+        <div class="section-title"><small>Special Effects</small><h2>مؤثرات تصنع اللحظة</h2><p>اختر المؤثر المناسب لافتتاحية مبهرة وصور أجمل.</p></div>
+        <div class="machines">
+          <div class="machine">🌫️ <div><b>Machine à fumée</b><br><span>آلة الدخان</span></div></div>
+          <div class="machine">🌙 <div><b>Machine à lune</b><br><span>مؤثرات إضاءة القمر</span></div></div>
+          <div class="machine">❄️ <div><b>Machine à neige</b><br><span>آلة الثلج</span></div></div>
+          <div class="machine">🫧 <div><b>Machine à bulles</b><br><span>آلة الفقاعات</span></div></div>
+          <div class="machine">⚡ <div><b>Cold Spark Machine</b><br><span>مؤثر الشرر البارد</span></div></div>
+          <div class="machine">✨ <div><b>Pistolet à étincelles</b><br><span>مسدس الشرر</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta">
+          <div class="section-title" style="margin-bottom:10px"><small>احجز مناسبتك</small><h2>جاهزون لصناعة أجواء لا تُنسى ✨</h2><p>للاستفسار عن الأسعار والتوفر، تواصل معنا مباشرة.</p></div>
+          <a class="phone" href="tel:0771037154">0771 03 71 54</a>
+          <div class="socials">
+            <a class="social" href="https://www.instagram.com/braygi_1?igsi=bTVkaXJzNWRheWYy" target="_blank">Instagram</a>
+            <a class="social" href="https://www.facebook.com/share/1HgL2z4emG/" target="_blank">Facebook</a>
+            <a class="social" href="https://www.tiktok.com/@berygi_1?_r=1&_t=ZS-99ESA5msgwi" target="_blank">TikTok</a>
+            <a class="social" href="https://wa.me/213771037154" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> البرايجي للأفراح والمناسبات — جميع الحقوق محفوظة</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelector('.menu').addEventListener('click',()=>document.querySelector('.links').classList.toggle('open'));
+    document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+  </script>
+</body>
+</html>
